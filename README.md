@@ -60,12 +60,17 @@ Its goal is transparency — helping users understand the **limits of AI respons
 
 1) Requirements
 - Python **3.10+**
-- Ollama installed and running
+- Ollama is installed and running
 
 Install Ollama from:  
 https://ollama.com
 
 ---
+Antimatter AI is free for personal and educational use.
+
+If you use Antimatter AI professionally or commercially,
+please consider purchasing a Pro License (£5)
+to support development.
 
  2) Install dependencies
 ```bash
