@@ -69,7 +69,7 @@ https://ollama.com
 
  2) Install dependencies
 ```bash
-pip install streamlit ollama requests pypdf python-docx SpeechRecognition
+pip install streamlit ollama requests pypdf python-docx SpeechRecognition beautifulsoup4
 For Linux:
 sudo apt install portaudio19-dev
 sudo apt install espeak
